@@ -1,0 +1,47 @@
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+
+# Keys and local secrets
+*.pem
+*.key
+secrets/
+
+# Optional local config (merge in code later if needed)
+configs/languages.local.yaml
+
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local-only spreadsheets (may contain participant-linked scores)
+/VAS.xlsx
+/WLS-data.xlsx
+
+# Generated extraction outputs (transcripts; keep local)
+/jsonl_files/
+/jsonl_files_normalized/
+
+# Stratified audio/text subset (participant-linked; keep local only)
+/stratified_subset/
+
+# Preprocessed train/test splits (verbatim/cleaned transcript text; local only)
+/preprocessed_data/
+
+# Label tables derived from restricted spreadsheets (may include study IDs; local only)
+/derived_labels/

@@ -1,0 +1,2 @@
+# Avoid "Permission denied" / bad interpreter on Linux (e.g. Grace) when scripts are edited on Windows.
+*.sh text eol=lf

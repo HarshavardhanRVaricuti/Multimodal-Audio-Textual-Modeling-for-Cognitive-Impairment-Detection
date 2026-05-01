@@ -1,0 +1,22 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+tqdm
+openpyxl
+pyyaml
+
+# Deep learning
+torch>=2.0
+torchaudio>=2.0
+librosa>=0.10
+transformers>=4.40
+datasets>=2.18
+accelerate>=0.28
+peft>=0.10
+sentence-transformers
+
+# Existing
+openai
+openai-whisper
