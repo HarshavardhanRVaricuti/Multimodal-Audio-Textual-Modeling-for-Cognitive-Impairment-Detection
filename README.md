@@ -268,18 +268,3 @@ RUN_PREP=0 RUN_VISUALIZATIONS=0 bash run_objectives_stratified_50pct.sh
 
 ---
 
-## Citation
-
-If this repository supports your work, please cite:
-
-```bibtex
-@misc{shakeri2025multiconadunifiedmultilingualconversational,
-  title={MultiConAD: A Unified Multilingual Conversational Dataset for Early Alzheimer's Detection},
-  author={Arezo Shakeri and Mina Farmanbar and Krisztian Balog},
-  year={2025},
-  eprint={2502.19208},
-  archivePrefix={arXiv},
-  primaryClass={cs.CL},
-  url={https://arxiv.org/abs/2502.19208}
-}
-```
